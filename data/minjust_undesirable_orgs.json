@@ -1,13 +1,13 @@
 {
-  "entries_sha256": "861bbcc0d84c53f6392b976ff83ed228931add08edc07c208b9f023896f6d2f2",
-  "entry_count": 443,
-  "fetched_at": "2026-11-28T01:17:06+00:00",
+  "entries_sha256": "d411602b45531b87455dd164b6e4faabc0fd0f9fe84c40d650aeeae756ad0edf",
+  "entry_count": 445,
+  "fetched_at": "2026-12-08T01:17:05+00:00",
   "freshness_window_days": 30,
   "generator": "ITSalt/ru-registries-mirror",
   "registry": "minjust_undesirable_orgs",
   "schema_version": 1,
-  "source_bytes": 48176,
-  "source_sha256": "d29a45fcc196ff9c8a880c31de4a9ab340724ed3e8923f1bb8ae14e34fffb147",
+  "source_bytes": 48395,
+  "source_sha256": "2a77ee8b5c7d718bcaf4a7a64a4d1b30319e5e9d2a1ac494c1da552e2795ff8e",
   "source_trust": "official",
   "source_url": "https://reestrs.minjust.gov.ru/rest/registry/c2d1692e-a9f6-5a79-13ee-5da5b42980df/export?",
   "title": "Перечень нежелательных организаций",
@@ -454,6 +454,8 @@
     {"aliases": ["Дроа!", "Время пришло!", "Пора!"], "decision": null, "excluded_at": null, "id": "row-440", "included_at": "13.11.2026", "inn": null, "kind": "org", "name": "Droa! (დროა!, «Дроа!», «Время пришло!», «Пора!»), Грузия", "ogrn": null, "raw": {}},
     {"aliases": ["Фонд Чарльза Кеттеринга", "Charles F. Kettering Foundation"], "decision": null, "excluded_at": null, "id": "row-441", "included_at": "13.11.2026", "inn": null, "kind": "org", "name": "Charles F. Kettering Foundation («Фонд Чарльза Кеттеринга»), Соединенные Штаты Америки", "ogrn": null, "raw": {}},
     {"aliases": ["Eurovision Mission"], "decision": null, "excluded_at": null, "id": "row-442", "included_at": "19.11.2026", "inn": null, "kind": "org", "name": "Eurovision Mission to Europe (EME), Великобритания", "ogrn": null, "raw": {}},
-    {"aliases": ["Архив российских независимых медиа", "Russian Independent Media Archive"], "decision": null, "excluded_at": null, "id": "row-443", "included_at": "27.11.2026", "inn": null, "kind": "org", "name": "Russian Independent Media Archive (RIMA, «Архив российских независимых медиа»), Соединенные Штаты Америки", "ogrn": null, "raw": {}}
+    {"aliases": ["Архив российских независимых медиа", "Russian Independent Media Archive"], "decision": null, "excluded_at": null, "id": "row-443", "included_at": "27.11.2026", "inn": null, "kind": "org", "name": "Russian Independent Media Archive (RIMA, «Архив российских независимых медиа»), Соединенные Штаты Америки", "ogrn": null, "raw": {}},
+    {"aliases": ["Австрийско-чеченский культурный центр Haus-Husam", "Австрийско-чеченский дом Haus-Husam", "Хаус-Хусам", "Tschetschenisches Haus"], "decision": null, "excluded_at": null, "id": "row-444", "included_at": "07.12.2026", "inn": null, "kind": "org", "name": "Österreich-Tschetschenisches Haus-Husam («Австрийско-чеченский культурный центр Haus-Husam», «Австрийско-чеченский дом Haus-Husam», «Хаус-Хусам»), Австрийская Республика", "ogrn": null, "raw": {}},
+    {"aliases": ["Совет по делам Малой Литвы"], "decision": null, "excluded_at": null, "id": "row-445", "included_at": "07.12.2026", "inn": null, "kind": "org", "name": "Mažosios Lietuvos reikalų taryba («Совет по делам Малой Литвы»), Литовская Республика", "ogrn": null, "raw": {}}
   ]
 }
