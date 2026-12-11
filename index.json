@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-10T01:17:03+00:00",
+  "generated_at": "2026-12-11T01:17:02+00:00",
   "generator": "ITSalt/ru-registries-mirror",
   "registries": {
     "fsb_terrorist_orgs": {
       "entries_sha256": "f4dae0691d20cba095a307c0f743c30883cde5270819097171741088a4499eb8",
       "entry_count": 79,
-      "fetched_at": "2026-12-10T01:17:05+00:00",
+      "fetched_at": "2026-12-11T01:17:04+00:00",
       "file": "data/fsb_terrorist_orgs.json",
       "freshness_window_days": 45,
       "source_sha256": "7c5662c31c44e4b69908d6ffa84e8e0776cc35d352eda94d6dc30cfce76589cd",
@@ -16,7 +16,7 @@
     "minjust_extremist_materials": {
       "entries_sha256": "6c5942085e0cee8f4bf9a4d70c23ddd87802f689c582fb677d7e5b4934775bf8",
       "entry_count": 5496,
-      "fetched_at": "2026-12-10T01:17:04+00:00",
+      "fetched_at": "2026-12-11T01:17:03+00:00",
       "file": "data/minjust_extremist_materials.json",
       "freshness_window_days": 30,
       "source_sha256": "1c780ff3d164250965261016d0a8a3740addf65eea295058aa133d2db0f26ea0",
@@ -30,7 +30,7 @@
       "fetched_at": "2026-11-24T01:17:05+00:00",
       "file": "data/minjust_extremist_orgs.json",
       "freshness_window_days": 45,
-      "last_attempt_at": "2026-12-10T01:17:03+00:00",
+      "last_attempt_at": "2026-12-11T01:17:02+00:00",
       "last_error": "https://minjust.gov.ru/ru/documents/7822/: HTTPError: HTTP Error 404: NOT FOUND",
       "source_sha256": "78f609c08b38c65f18481168eff0da08d7db1cbdfe4e26dbbf08a1dae719914f",
       "source_url": "https://minjust.gov.ru/ru/documents/7822/",
@@ -40,10 +40,10 @@
     "minjust_foreign_agents": {
       "entries_sha256": "9f208f7edafc2919cb47aae71769b0043aec049d70bf585767eeaf00328666c6",
       "entry_count": 1313,
-      "fetched_at": "2026-12-10T01:17:05+00:00",
+      "fetched_at": "2026-12-11T01:17:05+00:00",
       "file": "data/minjust_foreign_agents.json",
       "freshness_window_days": 10,
-      "source_sha256": "d5fe6c8d2538db30b4cac6de1ef2ec76d3dfc052a956b8c050368d55176bc8be",
+      "source_sha256": "ecd097b2ca1cb75b6242312cc469d26bd64e8fcb2d68d2a2cf47d837cd2682db",
       "source_url": "https://reestrs.minjust.gov.ru/rest/registry/39b95df9-9a68-6b6d-e1e3-e6388507067e/export?",
       "status": "ok",
       "title": "Реестр иностранных агентов"
@@ -51,10 +51,10 @@
     "minjust_undesirable_orgs": {
       "entries_sha256": "d411602b45531b87455dd164b6e4faabc0fd0f9fe84c40d650aeeae756ad0edf",
       "entry_count": 445,
-      "fetched_at": "2026-12-10T01:17:06+00:00",
+      "fetched_at": "2026-12-11T01:17:05+00:00",
       "file": "data/minjust_undesirable_orgs.json",
       "freshness_window_days": 30,
-      "source_sha256": "33b4ad49c0ff413f79676de882ebdfe971a8b12485ffd74e8b2d0952170f6780",
+      "source_sha256": "110066da745a7cd5348a43374e213dfc88c9fcc6bc4d49289901b4caf64a7416",
       "source_url": "https://reestrs.minjust.gov.ru/rest/registry/c2d1692e-a9f6-5a79-13ee-5da5b42980df/export?",
       "status": "ok",
       "title": "Перечень нежелательных организаций"
