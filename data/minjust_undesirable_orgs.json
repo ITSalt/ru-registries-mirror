@@ -1,13 +1,13 @@
 {
-  "entries_sha256": "8f7cf3e91e8a35b0b801ed3839cb895de5e42f755602327dfd5861c277cbf8a4",
-  "entry_count": 449,
-  "fetched_at": "2026-12-15T01:17:06+00:00",
+  "entries_sha256": "e8dee4c7c1abc44bac844e1746c5a8b2de19817d0a287ecc0af54b29d10a3550",
+  "entry_count": 450,
+  "fetched_at": "2026-12-19T01:17:06+00:00",
   "freshness_window_days": 30,
   "generator": "ITSalt/ru-registries-mirror",
   "registry": "minjust_undesirable_orgs",
   "schema_version": 1,
-  "source_bytes": 48767,
-  "source_sha256": "571537e190120745581c3b604ecd8b69a14243bd1d55504b991be621c7e4c7a5",
+  "source_bytes": 48836,
+  "source_sha256": "0d7a9c5b328ceb3e217dec2764a15ac9a8f6a609c55b671be28cf821dc1deb2b",
   "source_trust": "official",
   "source_url": "https://reestrs.minjust.gov.ru/rest/registry/c2d1692e-a9f6-5a79-13ee-5da5b42980df/export?",
   "title": "Перечень нежелательных организаций",
@@ -460,6 +460,7 @@
     {"aliases": ["Датский институт против пыток", "Dansk Institut Mod Tortur", "Danish Institute Against Torture"], "decision": null, "excluded_at": null, "id": "row-446", "included_at": "14.12.2026", "inn": null, "kind": "org", "name": "Dansk Institut Mod Tortur (DIGNITY, Danish Institute Against Torture, «Датский институт против пыток»), Королевство Дания", "ogrn": null, "raw": {}},
     {"aliases": ["Украинская сеть доверия", "Украинская цепочка доверия", "Ukraine Trustchain"], "decision": null, "excluded_at": null, "id": "row-447", "included_at": "14.12.2026", "inn": null, "kind": "org", "name": "Ukraine Trustchain (UTC, «Украинская сеть доверия», «Украинская цепочка доверия»), Соединенные Штаты Америки", "ogrn": null, "raw": {}},
     {"aliases": ["Юперы за Украину"], "decision": null, "excluded_at": null, "id": "row-448", "included_at": "14.12.2026", "inn": null, "kind": "org", "name": "Yoopers for Ukraine (YFU, «Юперы за Украину»), Соединенные Штаты Америки", "ogrn": null, "raw": {}},
-    {"aliases": ["Свободная Украина", "Fritt Ukraina"], "decision": null, "excluded_at": null, "id": "row-449", "included_at": "14.12.2026", "inn": null, "kind": "org", "name": "Fritt Ukraina («Свободная Украина»), Королевство Норвегия", "ogrn": null, "raw": {}}
+    {"aliases": ["Свободная Украина", "Fritt Ukraina"], "decision": null, "excluded_at": null, "id": "row-449", "included_at": "14.12.2026", "inn": null, "kind": "org", "name": "Fritt Ukraina («Свободная Украина»), Королевство Норвегия", "ogrn": null, "raw": {}},
+    {"aliases": ["Зона Свободы"], "decision": null, "excluded_at": null, "id": "row-450", "included_at": "18.12.2026", "inn": null, "kind": "org", "name": "Проект «Зона Свободы», Соединенные Штаты Америки", "ogrn": null, "raw": {}}
   ]
 }
